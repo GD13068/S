@@ -1,69 +1,6 @@
 {
   "data": [
     {
-      "date": "November 30, 2026",
-      "list": []
-    },
-    {
-      "date": "December 1, 2026",
-      "list": [
-        {
-          "showName": "Best Medicine",
-          "episodeName": "The Song Good-bye",
-          "seasonNumber": "2",
-          "episodeNumberInSeason": "9",
-          "airTime": "7:00",
-          "channel": "Fox] [G"
-        }
-      ]
-    },
-    {
-      "date": "December 2, 2026",
-      "list": [
-        {
-          "showName": "Scrubs",
-          "episodeName": "My Worthless Peon",
-          "seasonNumber": "11",
-          "episodeNumberInSeason": "9",
-          "airTime": "7:00",
-          "channel": "ABC"
-        },
-        {
-          "showName": "Abbott Elementary",
-          "episodeName": "One Hundred",
-          "seasonNumber": "6",
-          "episodeNumberInSeason": "7",
-          "airTime": "7:30",
-          "channel": "ABC"
-        }
-      ]
-    },
-    {
-      "date": "December 3, 2026",
-      "list": [
-        {
-          "showName": "Georgie & Mandy's First Marriage",
-          "episodeName": "A New Organist and an Apartment With a Pool",
-          "seasonNumber": "3",
-          "episodeNumberInSeason": "8",
-          "airTime": "7:00",
-          "channel": "CBS"
-        }
-      ]
-    },
-    {
-      "date": "December 4, 2026",
-      "list": []
-    },
-    {
-      "date": "December 5, 2026",
-      "list": []
-    },
-    {
-      "date": "December 6, 2026",
-      "list": []
-    },
-    {
       "date": "December 7, 2026",
       "list": [
         {
@@ -75,6 +12,290 @@
           "channel": "NBC"
         }
       ]
+    },
+    {
+      "date": "December 8, 2026",
+      "list": [
+        {
+          "showName": "Only Murders in the Building",
+          "episodeName": "The Changing of the Guard\" & \"The Girls with the Curls",
+          "seasonNumber": "6",
+          "episodeNumberInSeason": "1 & S6 E2",
+          "airTime": "11:01",
+          "channel": "Hulu] [G"
+        },
+        {
+          "showName": "Best Medicine",
+          "episodeName": "Welkome Back [Fall finale]",
+          "seasonNumber": "2",
+          "episodeNumberInSeason": "10",
+          "airTime": "7:00",
+          "channel": "Fox] [G"
+        }
+      ]
+    },
+    {
+      "date": "December 9, 2026",
+      "list": [
+        {
+          "showName": "Chicago Med",
+          "episodeName": "Last Christmas I Gave You My Heart... [Fall finale]",
+          "seasonNumber": "12",
+          "episodeNumberInSeason": "8",
+          "airTime": "7:00",
+          "channel": "NBC] [G"
+        },
+        {
+          "showName": "Scrubs",
+          "episodeName": "My Wonderful Life [season finale]",
+          "seasonNumber": "11",
+          "episodeNumberInSeason": "10",
+          "airTime": "7:00",
+          "channel": "ABC"
+        },
+        {
+          "showName": "Abbott Elementary",
+          "episodeName": "Parents [Fall finale]",
+          "seasonNumber": "6",
+          "episodeNumberInSeason": "8",
+          "airTime": "7:30",
+          "channel": "ABC"
+        }
+      ]
+    },
+    {
+      "date": "December 10, 2026",
+      "list": [
+        {
+          "showName": "Georgie & Mandy's First Marriage",
+          "episodeName": "A Community Center and the Sexiest Kind of Tub [Fall finale]",
+          "seasonNumber": "3",
+          "episodeNumberInSeason": "9",
+          "airTime": "7:00",
+          "channel": "CBS"
+        }
+      ]
+    },
+    {
+      "date": "December 11, 2026",
+      "list": []
+    },
+    {
+      "date": "December 12, 2026",
+      "list": []
+    },
+    {
+      "date": "December 13, 2026",
+      "list": []
+    },
+    {
+      "date": "December 14, 2026",
+      "list": [
+        {
+          "showName": "St. Denis Medical",
+          "episodeName": "A.I. Is the Future and I Love It",
+          "seasonNumber": "3",
+          "episodeNumberInSeason": "6",
+          "airTime": "7:00",
+          "channel": "NBC"
+        }
+      ]
+    },
+    {
+      "date": "December 15, 2026",
+      "list": [
+        {
+          "showName": "Only Murders in the Building",
+          "episodeName": "The Hothouse Flower\" & \"Doubles",
+          "seasonNumber": "6",
+          "episodeNumberInSeason": "3 & S6 E4",
+          "airTime": "11:01",
+          "channel": "Hulu] [G"
+        }
+      ]
+    },
+    {
+      "date": "December 16, 2026",
+      "list": []
+    },
+    {
+      "date": "December 17, 2026",
+      "list": []
+    },
+    {
+      "date": "December 18, 2026",
+      "list": []
+    },
+    {
+      "date": "December 19, 2026",
+      "list": []
+    },
+    {
+      "date": "December 20, 2026",
+      "list": []
+    },
+    {
+      "date": "December 21, 2026",
+      "list": [
+        {
+          "showName": "St. Denis Medical",
+          "episodeName": "Santa Would've Been Perfect For This Party [Fall finale]",
+          "seasonNumber": "3",
+          "episodeNumberInSeason": "7",
+          "airTime": "7:00",
+          "channel": "NBC"
+        }
+      ]
+    },
+    {
+      "date": "December 22, 2026",
+      "list": [
+        {
+          "showName": "Only Murders in the Building",
+          "episodeName": "TBA",
+          "seasonNumber": "6",
+          "episodeNumberInSeason": "5",
+          "airTime": "11:01",
+          "channel": "Hulu] [G"
+        }
+      ]
+    },
+    {
+      "date": "December 23, 2026",
+      "list": []
+    },
+    {
+      "date": "December 24, 2026",
+      "list": []
+    },
+    {
+      "date": "December 25, 2026",
+      "list": []
+    },
+    {
+      "date": "December 26, 2026",
+      "list": []
+    },
+    {
+      "date": "December 27, 2026",
+      "list": []
+    },
+    {
+      "date": "December 28, 2026",
+      "list": []
+    },
+    {
+      "date": "December 29, 2026",
+      "list": [
+        {
+          "showName": "Only Murders in the Building",
+          "episodeName": "TBA",
+          "seasonNumber": "6",
+          "episodeNumberInSeason": "6",
+          "airTime": "11:01",
+          "channel": "Hulu] [G"
+        }
+      ]
+    },
+    {
+      "date": "December 30, 2026",
+      "list": []
+    },
+    {
+      "date": "December 31, 2026",
+      "list": []
+    },
+    {
+      "date": "January 1, 2026",
+      "list": []
+    },
+    {
+      "date": "January 2, 2026",
+      "list": []
+    },
+    {
+      "date": "January 3, 2026",
+      "list": []
+    },
+    {
+      "date": "January 4, 2026",
+      "list": [
+        {
+          "showName": "St. Denis Medical",
+          "episodeName": "TBA",
+          "seasonNumber": "3",
+          "episodeNumberInSeason": "8",
+          "airTime": "7:00",
+          "channel": "NBC"
+        }
+      ]
+    },
+    {
+      "date": "January 5, 2026",
+      "list": [
+        {
+          "showName": "Only Murders in the Building",
+          "episodeName": "TBA",
+          "seasonNumber": "6",
+          "episodeNumberInSeason": "7",
+          "airTime": "11:01",
+          "channel": "Hulu] [G"
+        },
+        {
+          "showName": "Best Medicine",
+          "episodeName": "TBA",
+          "seasonNumber": "2",
+          "episodeNumberInSeason": "11",
+          "airTime": "7:00",
+          "channel": "Fox] [G"
+        },
+        {
+          "showName": "Will Trent",
+          "episodeName": "TBA",
+          "seasonNumber": "5",
+          "episodeNumberInSeason": "1",
+          "airTime": "7:00",
+          "channel": "ABC"
+        }
+      ]
+    },
+    {
+      "date": "January 6, 2026",
+      "list": [
+        {
+          "showName": "Chicago Med",
+          "episodeName": "TBA",
+          "seasonNumber": "12",
+          "episodeNumberInSeason": "9",
+          "airTime": "7:00",
+          "channel": "NBC] [G"
+        }
+      ]
+    },
+    {
+      "date": "January 7, 2026",
+      "list": [
+        {
+          "showName": "The Pitt",
+          "episodeName": "TBA",
+          "seasonNumber": "3",
+          "episodeNumberInSeason": "1",
+          "airTime": "8:01",
+          "channel": "HBO Max"
+        }
+      ]
+    },
+    {
+      "date": "January 8, 2026",
+      "list": []
+    },
+    {
+      "date": "January 9, 2026",
+      "list": []
+    },
+    {
+      "date": "January 10, 2026",
+      "list": []
     }
   ]
 }
